@@ -1,0 +1,10 @@
+2025-12-30 13:23:50,854 - ERROR - Binance API Exception during initialization: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2025-12-30 13:25:54,341 - ERROR - Binance API Exception during initialization: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2025-12-30 13:27:19,309 - ERROR - Binance API Exception during initialization: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2025-12-30 13:31:36,910 - INFO - Connecting to Binance Futures Testnet...
+2025-12-30 13:31:37,911 - ERROR - API Error -2015: Invalid API-key, IP, or permissions.
+2025-12-30 13:31:37,912 - ERROR - Ensure you are using FUTURES Testnet keys from https://testnet.binancefuture.com
+2025-12-30 13:33:22,164 - INFO - Connecting to Binance Futures Testnet...
+2025-12-30 13:33:22,643 - INFO - Successfully connected to Binance Futures Testnet.
+2025-12-30 13:33:55,848 - INFO - Connecting to Binance Futures Testnet...
+2025-12-30 13:33:56,267 - INFO - Successfully connected to Binance Futures Testnet.
